@@ -1,0 +1,41 @@
+# ───────────── Compiled output / build artifacts ─────────────
+out/
+bin/
+build/
+target/
+*.class
+
+# ───────────── Downloaded dependencies (re-fetch from Maven Central) ─────────────
+# Connector/J is large and reproducible; see BACKEND_README.md for the URL.
+lib/
+*.jar
+
+# ───────────── Logs & local scratch ─────────────
+*.log
+scratch_app.log
+hs_err_pid*.log
+replay_pid*.log
+
+# ───────────── IDE / editor ─────────────
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.swp
+*~
+
+# ───────────── OS noise ─────────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# ───────────── Office temp lock files (from the .docx/.xlsx in this repo) ─────────────
+~$*.docx
+~$*.xlsx
+
+# ───────────── Local credentials override (optional, if you split secrets out) ─────────────
+db.properties
+*.local
