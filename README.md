@@ -5,10 +5,6 @@ and assignments. Built with the **MVC / DAO** pattern: a Swing UI layer talking
 to a JDBC data-access layer through DAO classes, with parameterized queries and
 custom exceptions.
 
-> Full design details are in [`project_specification.md`](project_specification.md).
-> Layer-specific docs: [`BACKEND_README.md`](BACKEND_README.md) ·
-> [`FRONTEND_README.md`](FRONTEND_README.md).
-
 ---
 
 ## Features
